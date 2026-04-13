@@ -1,0 +1,2131 @@
+{
+  "app_config": {
+    "name": "Kedi Healthcare Global Ecosystem",
+    "version": "2.2.0",
+    "description": "Standardized Clinical Protocol & Natural Supplement Platform featuring Kedi Reishi Premium.",
+    "theme_color": "#d4a017",
+    "background_color": "#ffffff",
+    "brand_color": "#ff9d00",
+    "secondary_color": "#4d231c",
+    "clinical_standard": "NAFDAC & ISO 9001 Certified"
+  },
+  "firebase_config": {
+    "apiKey": "AIzaSyBVfMQ5gw7qHJGbB_AmmKOL3VqLlfNfDrE",
+    "authDomain": "kedi-pharmacy.firebaseapp.com",
+    "projectId": "kedi-pharmacy",
+    "storageBucket": "kedi-pharmacy.firebasestorage.app",
+    "messagingSenderId": "113444919872",
+    "appId": "1:113444919872:web:ac71879c9694e8450ddda5",
+    "measurementId": "G-ZKBEC3EM8X",
+    "firestore": {
+      "collection": "orders",
+      "region": "us-central1",
+      "persistence": true
+    }
+  },
+  "website_structure": {
+    "base_url": "https://kedicare.vercel.app/",
+    "support_contact": "+2348114270136",
+    "catalog_title": "Solution Ecosystem",
+    "success_header": "User Success Stories"
+  },
+  "product_catalog": [
+    {
+      "id": "reishi",
+      "name": "Reishi",
+      "price": 20000,
+      "img": "Reishi.png",
+      "use": "Immune System & BP",
+      "clinical_name": "Ganoderma Lucidum",
+      "keywords": [
+        "Kedi Reishi",
+        "Ganoderma Lucidum",
+        "Immune System Booster",
+        "Blood Pressure Regulator",
+        "Stress Relief",
+        "King of Herbs",
+        "Longevity Supplement",
+        "Natural Adaptogen",
+        "Detoxification",
+        "Antioxidant"
+      ],
+      "faqs": [
+        {
+          "q": "How does Reishi support heart health and blood pressure?",
+          "a": "Kedi Reishi contains specific triterpenes that help widen coronary arteries and improve blood flow, while naturally balancing blood viscosity to support healthy pressure levels."
+        },
+        {
+          "q": "Is Reishi safe for daily long-term use?",
+          "a": "Yes. As a 'Superior Adaptogen,' Reishi is non-toxic and helps the body adapt to stressors without overstimulating any specific organ, making it ideal for continuous immune support."
+        },
+        {
+          "q": "Can Reishi help with chronic fatigue or insomnia?",
+          "a": "Absolutely. Reishi modulates the nervous system, helping to reduce stress hormones and promote deeper, more restorative sleep over time."
+        },
+        {
+          "q": "How does Reishi bolster the immune system?",
+          "a": "It actively stimulates the production of macrophages and natural killer cells, establishing a strong defense protocol against recurring infections."
+        },
+        {
+          "q": "Is it beneficial for liver detoxification?",
+          "a": "Yes, Reishi supports liver enzyme production, aiding the body in efficiently filtering out environmental toxins and metabolic waste."
+        },
+        {
+          "q": "What is the recommended daily dosage for general wellness?",
+          "a": "For maintenance and overall immune support, we recommend taking 3 capsules twice daily. For specific chronic issues, consult our detailed clinical protocol."
+        }
+      ]
+    },
+    {
+      "id": "gastrifort",
+      "name": "Gastrifort",
+      "price": 20000,
+      "img": "Gastrifort.png",
+      "use": "Stomach Ulcer & Bloating",
+      "clinical_name": "Royal Jelly & Herbal Synthesis",
+      "keywords": [
+        "Kedi Gastrifort",
+        "Stomach Ulcer Remedy",
+        "Acid Reflux Treatment",
+        "Bloating Relief",
+        "Digestive Health",
+        "Gastric Repair",
+        "Royal Jelly",
+        "Herbal Ulcer Cure",
+        "Gut Shield",
+        "Dyspepsia Relief"
+      ],
+      "indications": [
+        {
+          "icon": "ri-fire-line",
+          "title": "Ulcer Relief",
+          "desc": "Soothes chronic gastric ulcers."
+        },
+        {
+          "icon": "ri-drop-line",
+          "title": "Digestion",
+          "desc": "Helps chronic dyspepsia."
+        },
+        {
+          "icon": "ri-windy-fill",
+          "title": "Acid Reflux",
+          "desc": "Balances stomach acidity safely."
+        },
+        {
+          "icon": "ri-service-line",
+          "title": "Appetite",
+          "desc": "Restores healthy eating drives."
+        },
+        {
+          "icon": "ri-shield-flash-line",
+          "title": "Gut Shield",
+          "desc": "Coats stomach lining actively."
+        },
+        {
+          "icon": "ri-mental-health-line",
+          "title": "Bloating",
+          "desc": "Calms post-meal distention."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "Obi O.",
+          "loc": "NG",
+          "quote": "\"Cured my severe ulcer pains.\""
+        },
+        {
+          "n": "Anna M.",
+          "loc": "CA",
+          "quote": "\"No more heartburn after dinner.\""
+        }
+      ],
+      "trivia": [
+        "The stomach lining regenerates rapidly, but needs alkaline herbs to heal.",
+        "H. pylori infections are often aggravated by over-the-counter antacids."
+      ],
+      "faqs": [
+        {
+          "q": "How long does it take to see results for chronic ulcers?",
+          "a": "While initial relief often occurs within 7-14 days, complete systemic healing of the stomach lining typically requires a consistent 40-day protocol (Intensive Cycle) to prevent recurrence."
+        },
+        {
+          "q": "Is Gastrifort safe to take alongside other medications?",
+          "a": "Yes, Gastrifort is a natural herbal synthesis. However, we recommend a 2-hour window between taking herbal supplements and synthetic drugs to ensure optimal absorption of both."
+        },
+        {
+          "q": "Can it help with chronic acid reflux (GERD)?",
+          "a": "Absolutely. Gastrifort works by balancing stomach pH levels and strengthening the esophageal sphincter naturally, addressing the root cause of reflux rather than just masking symptoms."
+        },
+        {
+          "q": "What is the recommended dosage for severe bloating?",
+          "a": "For acute bloating, we recommend 3 capsules twice daily after meals. For maintenance of digestive health, 2 capsules twice daily is sufficient."
+        },
+        {
+          "q": "Are there any dietary restrictions while using Gastrifort?",
+          "a": "For maximum efficacy, we recommend avoiding extremely spicy foods and caffeinated beverages during the first 14 days of the protocol to allow the herbal shield to coat the stomach lining effectively."
+        },
+        {
+          "q": "Does Gastrifort contain any artificial preservatives?",
+          "a": "No. Kedi Gastrifort is formulated with 100% natural herbal extracts and Royal Jelly, processed using cold-synthesis technology to preserve medicinal enzymes without chemical additives."
+        },
+        {
+          "q": "Can I use Gastrifort if I have H. pylori?",
+          "a": "Yes, Gastrifort's herbal synthesis actively helps neutralize an environment that fosters H. pylori by restoring the stomach's natural mucosal defense."
+        }
+      ]
+    },
+    {
+      "id": "eye-beta",
+      "name": "Eye Beta",
+      "price": 25000,
+      "img": "Eye Beta.png",
+      "use": "Glaucoma & Vision",
+      "clinical_name": "Ocular Carotenoids",
+      "keywords": [
+        "Kedi Eye Beta",
+        "Glaucoma Treatment",
+        "Vision Support",
+        "Ocular Carotenoids",
+        "Cataract Prevention",
+        "Night Vision Improvement",
+        "Blue Light Protection",
+        "Eye Strain Relief",
+        "Lutein Supplement",
+        "Retinal Health"
+      ],
+      "faqs": [
+        {
+          "q": "Can Eye Beta help with blurred vision caused by blue light?",
+          "a": "Yes. Eye Beta is rich in Lutein and Zeaxanthin, which act as natural internal filters against high-energy blue light from screens, reducing oxidative stress on the retina."
+        },
+        {
+          "q": "How does it support Glaucoma management?",
+          "a": "Eye Beta improves ocular micro-circulation and supports healthy intraocular pressure levels by nourishing the optic nerve with essential carotenoids."
+        },
+        {
+          "q": "Is it helpful for night blindness?",
+          "a": "Absolutely. It enhances the production of rhodopsin in the eyes, which significantly improves visual acuity in low-light conditions."
+        },
+        {
+          "q": "Can it prevent cataracts from worsening?",
+          "a": "While it is not a replacement for surgery, the powerful antioxidants in Eye Beta slow down the oxidative degradation of the eye lens associated with cataracts."
+        },
+        {
+          "q": "How long should I use Eye Beta for noticeable results?",
+          "a": "Consistent use for 30 to 60 days is recommended for measurable improvements in visual strain and clarity."
+        },
+        {
+          "q": "Are there any side effects?",
+          "a": "Eye Beta is a purely natural carotenoid blend and has no known adverse side effects when taken at the recommended daily dosage."
+        }
+      ]
+    },
+    {
+      "id": "constilease",
+      "name": "Constilease",
+      "price": 22000,
+      "img": "Constilease.png",
+      "use": "Constipation & Pile",
+      "clinical_name": "Radix Astragali Compound",
+      "keywords": [
+        "Kedi Constilease",
+        "Constipation Relief",
+        "Pile Treatment",
+        "Digestive Cleanser",
+        "Radix Astragali",
+        "Bowel Movement",
+        "Toxin Flush",
+        "Acne Control",
+        "Weight Loss Support",
+        "Natural Laxative"
+      ],
+      "faqs": [
+        {
+          "q": "How quickly does Constilease relieve constipation?",
+          "a": "Most users experience gentle, cramp-free bowel movements within 12 to 24 hours of taking Constilease."
+        },
+        {
+          "q": "Is Constilease safe for chronic piles?",
+          "a": "Yes, by softening the stool and reducing bowel transit time, it removes the strain that exacerbates hemorrhoids and piles."
+        },
+        {
+          "q": "Will it cause dependency like chemical laxatives?",
+          "a": "No. Constilease works by naturally stimulating the peristalsis (muscle contractions) of your colon rather than irritating it, preventing dependency."
+        },
+        {
+          "q": "Can it help clear skin acne?",
+          "a": "Yes! By efficiently flushing metabolic toxins out of the gastrointestinal tract, it prevents them from being excreted through the skin as acne."
+        },
+        {
+          "q": "Should I take it before or after meals?",
+          "a": "We recommend taking Constilease with warm water immediately after your final meal of the day for an effective morning cleanse."
+        },
+        {
+          "q": "Does it cause severe stomach cramps?",
+          "a": "Unlike harsh stimulant laxatives, Constilease is formulated with Radix Astragali to soothe the digestive tract, resulting in a painless flush."
+        }
+      ]
+    },
+    {
+      "id": "magilim",
+      "name": "Magilim",
+      "price": 25000,
+      "img": "Magilim.png",
+      "use": "Weight Loss & Sugar",
+      "clinical_name": "Konjac Glucomannan Extract",
+      "keywords": [
+        "Kedi Magilim",
+        "Weight Loss Supplement",
+        "Sugar Level Control",
+        "Konjac Glucomannan",
+        "Appetite Suppressant",
+        "Fat Burner",
+        "Cholesterol Management",
+        "Fiber Supplement",
+        "Satiety",
+        "Metabolic Boost"
+      ],
+      "faqs": [
+        {
+          "q": "How does Magilim aid in weight loss?",
+          "a": "Magilim contains Konjac Glucomannan, which expands naturally in the stomach to create a sense of fullness (satiety) and slows down the absorption of fats and sugars from your diet."
+        },
+        {
+          "q": "Can I take Magilim if I have high blood sugar?",
+          "a": "Yes. Magilim is excellent for glucose management as it buffers the absorption of carbohydrates, preventing sharp spikes in blood sugar levels after meals."
+        },
+        {
+          "q": "Do I need to follow a strict diet while taking Magilim?",
+          "a": "While Magilim is a powerful appetite suppressant, combining it with a balanced, low-carb diet ensures the fastest and most sustainable weight management results."
+        },
+        {
+          "q": "How much water should I drink with Magilim?",
+          "a": "It is critical to drink at least one full glass of water with each dose, as the Konjac Glucomannan needs hydration to expand and function properly in the digestive tract."
+        },
+        {
+          "q": "Can Magilim help with cholesterol levels?",
+          "a": "Yes. The soluble fiber in Magilim binds to cholesterol in the digestive system, safely expelling it before it can enter the bloodstream."
+        },
+        {
+          "q": "How soon will I notice changes in my appetite?",
+          "a": "Most users report a significant reduction in cravings and overall appetite within the first 3 to 5 days of starting the protocol."
+        }
+      ]
+    },
+    {
+      "id": "diawell",
+      "name": "Diawell",
+      "price": 25000,
+      "img": "DIAWELL.png",
+      "use": "Diabetes & Glucose",
+      "clinical_name": "Momordica Charantia Synthesis",
+      "keywords": [
+        "Kedi Diawell",
+        "Diabetes Treatment",
+        "Blood Sugar Regulator",
+        "Momordica Charantia",
+        "Pancreas Health",
+        "Insulin Sensitivity",
+        "Diabetic Neuropathy Relief",
+        "Glucose Buffer",
+        "Metabolic Solution",
+        "Natural Diabetes Care"
+      ],
+      "faqs": [
+        {
+          "q": "How does Diawell support pancreatic health?",
+          "a": "Diawell is formulated with Momordica Charantia to naturally stimulate pancreatic beta cells and improve insulin sensitivity at the cellular level."
+        },
+        {
+          "q": "Can Diawell be used to manage diabetic neuropathy?",
+          "a": "Yes. By stabilizing blood glucose levels, Diawell helps reduce the oxidative stress on nerves, which is the primary cause of diabetic numbness and tingling."
+        },
+        {
+          "q": "Is Diawell suitable for Type 2 Diabetes management?",
+          "a": "Absolutely. It is specifically designed to assist with metabolizing glucose more efficiently, making it an excellent protocol for Type 2 management."
+        },
+        {
+          "q": "Can I safely combine Diawell with synthetic insulin?",
+          "a": "Since Diawell naturally lowers blood sugar, we advise monitoring your glucose levels closely and leaving a 2-hour gap between botanical and synthetic medications."
+        },
+        {
+          "q": "Does Diawell help with chronic fatigue associated with diabetes?",
+          "a": "Yes. By ensuring glucose is successfully transported into the cells for energy instead of lingering in the bloodstream, Diawell restores systemic vitality."
+        },
+        {
+          "q": "Are there any side effects like sudden sugar crashes?",
+          "a": "No, because Diawell acts as a natural buffer, it stabilizes rather than aggressively spiking or dropping blood sugar levels, preventing typical crashes."
+        }
+      ]
+    },
+    {
+      "id": "gynapharm",
+      "name": "Gynapharm",
+      "price": 25000,
+      "img": "GYNAPHARM.png",
+      "use": "Pelvic Inflammatory & UTI",
+      "clinical_name": "Uterine Botanical Guard",
+      "keywords": [
+        "Kedi Gynapharm",
+        "Uterine Health",
+        "Fibroid Shrinking",
+        "Pelvic Inflammatory Disease",
+        "UTI Remedy",
+        "Infection Treatment",
+        "Vaginitis Care",
+        "Hormonal Balance",
+        "Female Vitality",
+        "Botanical Reproductive Guard"
+      ],
+      "faqs": [
+        {
+          "q": "Can Gynapharm help with uterine fibroids?",
+          "a": "Yes. Gynapharm is designed to improve pelvic circulation and hormonal balance, which can help in naturally inhibiting the growth of fibroids and supporting their reduction over time."
+        },
+        {
+          "q": "Is Gynapharm effective for recurring UTIs?",
+          "a": "Absolutely. It acts as a botanical guard, clearing inflammatory toxins from the reproductive tract and strengthening the local immune response against infections."
+        },
+        {
+          "q": "Will Gynapharm help regulate my menstrual cycle?",
+          "a": "Yes, its botanical synthesis is specifically tailored to balance female hormones, assisting in resolving irregular cycles and severe dysmenorrhea."
+        },
+        {
+          "q": "Can I use Gynapharm to alleviate Pelvic Inflammatory Disease (PID)?",
+          "a": "Gynapharm is an excellent herbal protocol for managing PID by naturally reducing deep pelvic inflammation and clearing out persistent residual infections."
+        },
+        {
+          "q": "Is it safe to take Gynapharm while pregnant?",
+          "a": "As an advanced botanical protocol specifically formulated to shift hormonal and circulatory balances, it is generally NOT recommended during pregnancy."
+        },
+        {
+          "q": "How long is the recommended protocol for severe infections?",
+          "a": "For chronic or recurring pelvic infections, a full Intensive Cycle lasting 30 to 40 days is recommended to ensure the complete clearance of toxins."
+        }
+      ]
+    },
+    {
+      "id": "golden-hypha",
+      "name": "Golden Hypha",
+      "price": 25000,
+      "img": "Golden-Hypha.png",
+      "use": "Advanced Immune / Tumors",
+      "clinical_name": "Flammulina Velutipes Synthesis",
+      "keywords": [
+        "Kedi Golden Hypha",
+        "Immune System Support",
+        "Tumor Prevention",
+        "Flammulina Velutipes",
+        "Hepatitis Remedy",
+        "Cancer Support Supplement",
+        "Organ Detox",
+        "Advanced Biological Shield",
+        "White Blood Cell Boost",
+        "Polysaccharide Supplement"
+      ],
+      "faqs": [
+        {
+          "q": "How does Golden Hypha boost the immune system?",
+          "a": "Golden Hypha significantly increases the body's production of CD4+ T-cells and white blood cells, strengthening the biological shield against pathogens."
+        },
+        {
+          "q": "Can it be used alongside chemotherapy?",
+          "a": "Yes, it is often utilized to protect healthy cells, support liver function, and minimize the severe fatigue associated with harsh radiation/chemotherapy treatments."
+        },
+        {
+          "q": "Is it beneficial for Hepatitis recovery?",
+          "a": "Absolutely. Flammulina Velutipes actively regenerates damaged hepatic cells and reduces liver inflammation, aiding in comprehensive liver recovery."
+        },
+        {
+          "q": "Does it target benign tumors?",
+          "a": "Its potent polysaccharides induce apoptosis (programmed cell death) in abnormal cells, assisting the body in naturally shrinking benign growths."
+        },
+        {
+          "q": "How long is a standard immune-boosting protocol?",
+          "a": "For chronic immune suppression, a continuous 3-month Intensive Protocol is highly recommended."
+        },
+        {
+          "q": "Is it safe for daily prophylactic use?",
+          "a": "Yes, taking half the therapeutic dose daily is an excellent preventative measure for maintaining peak cellular defense."
+        }
+      ]
+    },
+    {
+      "id": "lycovite",
+      "name": "Lycovite",
+      "price": 25000,
+      "img": "LYCOVITE.jpg",
+      "use": "Prostate Health & Vitality",
+      "clinical_name": "Lycopersicon Esculentum Extract",
+      "keywords": [
+        "Kedi Lycovite",
+        "Prostate Health",
+        "Vitality Supplement",
+        "Lycopersicon Esculentum",
+        "Lycopene",
+        "Male Health",
+        "Antioxidant Protection",
+        "Cardiac Care",
+        "Urine Flow Support",
+        "PSA Level Management"
+      ],
+      "faqs": [
+        {
+          "q": "How does Lycovite protect the prostate?",
+          "a": "Lycovite provides a high concentration of Lycopene, a powerful antioxidant that specifically targets prostate tissue to neutralize free radicals and inhibit abnormal cell growth."
+        },
+        {
+          "q": "Can Lycovite help with frequent nighttime urination?",
+          "a": "Yes. By supporting healthy prostate size and reducing inflammatory pressure on the urethra, Lycovite helps improve urine flow and reduces the urge to urinate overnight."
+        },
+        {
+          "q": "Is Lycovite useful for managing elevated PSA levels?",
+          "a": "Yes, the Lycopersicon Esculentum Extract actively supports the normalization of Prostate-Specific Antigen (PSA) markers through sustained antioxidant action."
+        },
+        {
+          "q": "Does Lycovite offer benefits beyond prostate health?",
+          "a": "Absolutely. Lycopene is universally excellent for cardiovascular health, protecting the heart and maintaining healthy blood vessels alongside prostate care."
+        },
+        {
+          "q": "Is it safe to use preventatively before prostate issues arise?",
+          "a": "Yes! We highly recommend starting Lycovite proactively in your 40s to provide protective cellular shielding before the onset of age-related benign prostatic hyperplasia (BPH)."
+        },
+        {
+          "q": "What is the recommended protocol for treating enlarged prostate symptoms?",
+          "a": "For symptomatic relief, the protocol requires taking 2 capsules twice daily until PSA levels and urinary flow naturally normalize."
+        }
+      ]
+    },
+    {
+      "id": "cordy-royal-jelly",
+      "name": "Cordy Royal Jelly",
+      "price": 25000,
+      "img": "Cordy Royal Jelly.png",
+      "use": "Nervous System & Memory",
+      "clinical_name": "Cordyceps & Royal Jelly",
+      "keywords": [
+        "Kedi Cordy Royal Jelly",
+        "Nervous System Health",
+        "Memory Boost",
+        "Cordyceps",
+        "Royal Jelly",
+        "Anti-Aging",
+        "Fatigue Relief",
+        "Hormonal Balance",
+        "Energy Vitality",
+        "Cellular Rejuvenation"
+      ],
+      "faqs": [
+        {
+          "q": "How does Cordy Royal Jelly improve memory?",
+          "a": "By increasing cerebral blood flow and delivering oxygen directly to brain tissues, it enhances synaptic connectivity and overall cognitive focus."
+        },
+        {
+          "q": "Is it effective for chronic fatigue syndrome?",
+          "a": "Yes, the combination of Cordyceps and Royal Jelly naturally elevates ATP production in cells, eliminating deep-seated lethargy without caffeine crashes."
+        },
+        {
+          "q": "Can it help reduce cholesterol levels?",
+          "a": "Cordy Royal Jelly actively lowers triglycerides while boosting HDL (good cholesterol), ensuring cleaner arteries and cardiovascular health."
+        },
+        {
+          "q": "How does it affect the aging process?",
+          "a": "Royal Jelly is rich in 10-HDA, a unique anti-aging lipid that promotes cellular regeneration and delays the visible and internal markers of aging."
+        },
+        {
+          "q": "Is it safe for individuals with high blood pressure?",
+          "a": "Absolutely. It regulates blood pressure gently by dilating blood vessels and calming the central nervous system."
+        },
+        {
+          "q": "When is the best time to take Cordy Royal Jelly?",
+          "a": "For maximum energy and cognitive benefits, we recommend taking it early in the morning before breakfast."
+        }
+      ]
+    },
+    {
+      "id": "seven-layer-sanitary",
+      "name": "7 Layer Sanitary",
+      "price": 6500,
+      "img": "7 layer-sanitary-pad.png",
+      "use": "Menstrual Cramps & Hygiene",
+      "clinical_name": "Anion Technology Strip",
+      "keywords": [
+        "Kedi 7 Layer Sanitary",
+        "Sanitary Pads",
+        "Anion Technology",
+        "Menstrual Cramp Relief",
+        "Odor Control",
+        "Antibacterial Pads",
+        "Magnetic Energy",
+        "Hygienic Menstrual Care",
+        "High Absorption",
+        "Female Wellness"
+      ],
+      "indications": [
+        {
+          "icon": "ri-user-heart-line",
+          "title": "Anions",
+          "desc": "Emits negative ions for health."
+        },
+        {
+          "icon": "ri-water-flash-fill",
+          "title": "Absorption",
+          "desc": "Locks in liquid completely."
+        },
+        {
+          "icon": "ri-shield-star-fill",
+          "title": "Anti-Odor",
+          "desc": "Neutralizes molecular smells."
+        },
+        {
+          "icon": "ri-virus-line",
+          "title": "Anti-bacterial",
+          "desc": "Stops yeast proliferation."
+        },
+        {
+          "icon": "ri-women-line",
+          "title": "Comfort",
+          "desc": "Breathable, non-irritating base."
+        },
+        {
+          "icon": "ri-fire-line",
+          "title": "Cramps",
+          "desc": "Far-infrared heat reduces pain."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "Zara N.",
+          "loc": "UAE",
+          "quote": "\"It completely removed my severe cycle cramps.\""
+        },
+        {
+          "n": "Joy E.",
+          "loc": "NG",
+          "quote": "\"Dryness and comfort all day long. Unmatched.\""
+        }
+      ],
+      "trivia": [
+        "The anion strip generates up to 6,000 negative ions per cubic cm to suppress flora.",
+        "It physically draws out inflammatory toxins during standard menstrual flow.",
+        "Poor quality pads are a leading cause of recurring secondary pelvic infections."
+      ],
+      "faqs": [
+        {
+          "q": "Does it help with severe menstrual pain?",
+          "a": "Yes, the embedded magnetic core and anion strip generate far-infrared heat that gently diffuses uterine contractions and radically reduces cramp intensity."
+        },
+        {
+          "q": "How does the Anion technology eliminate odors?",
+          "a": "The strip emits up to 6,000 negative ions per cubic cm, physically neutralizing the bacteria responsible for foul menstrual odors."
+        },
+        {
+          "q": "Is it suitable for sensitive skin?",
+          "a": "The 7-Layer pad utilizes a premium, breathable organic cotton surface that prevents chafing, rashes, and the 'wet' discomfort of synthetic pads."
+        },
+        {
+          "q": "Can it prevent secondary pelvic infections?",
+          "a": "By maintaining excessive dryness and suppressing yeast proliferation dynamically, it removes the damp environment where UTIs and PID thrive."
+        },
+        {
+          "q": "How long can a single pad be worn safely?",
+          "a": "Thanks to the super-absorbent polymer layer that locks in moisture completely, a single pad provides secure protection for up to 8 hours."
+        },
+        {
+          "q": "Is this pad recommended for postpartum bleeding?",
+          "a": "Yes, its ultra-hygienic anti-bacterial properties make it extremely safe and comfortable for postpartum recovery."
+        }
+      ]
+    },
+    {
+      "id": "revive",
+      "name": "Revive",
+      "price": 24000,
+      "img": "Revive.png",
+      "use": "Male Impotence & Stamina",
+      "clinical_name": "Radix Ginseng Synthesis",
+      "keywords": [
+        "Kedi Revive",
+        "Male Intimacy",
+        "Stamina Boost",
+        "Radix Ginseng",
+        "Sexual Performance",
+        "Blood Flow Enhancer",
+        "Kidney Vitality",
+        "Male Energy",
+        "Testosterone Support",
+        "Natural Virility"
+      ],
+      "faqs": [
+        {
+          "q": "Is Revive an instant stimulant or a long-term cure?",
+          "a": "Revive provides both rapid vitality and long-term systemic healing by permanently optimizing blood flow to the reproductive organs."
+        },
+        {
+          "q": "Are there any side effects like headaches?",
+          "a": "Unlike synthetic stimulants, Kedi Revive is 100% herbal. It works synergistically with your cardiovascular system, averting harsh side effects and 'crashes'."
+        },
+        {
+          "q": "How does it resolve premature ejaculation?",
+          "a": "By significantly strengthening kidney vitality and controlling the nervous system's response to arousal, Revive greatly extends stamina."
+        },
+        {
+          "q": "Can older men with prostate issues use Revive?",
+          "a": "It is safe, but we highly recommend pairing it with Lycovite for maximum prostate protection while boosting libido."
+        },
+        {
+          "q": "Does Revive interact negatively with alcohol?",
+          "a": "While herbal, alcohol is a central nervous depressant. We recommend avoiding alcohol to experience Revive's maximum vasodilating power."
+        },
+        {
+          "q": "What is the recommended dosage for the best outcome?",
+          "a": "Take 1 to 2 capsules with warm water exactly 45 minutes before intimacy, or 1 capsule daily for gradual reproductive rejuvenation."
+        }
+      ]
+    },
+    {
+      "id": "eve-comfort",
+      "name": "Eve Comfort",
+      "price": 15000,
+      "img": "EVE-COMFORT.png",
+      "use": "Hormonal Balance & PCOS",
+      "clinical_name": "Angelica Sinensis Extract",
+      "keywords": [
+        "Kedi Eve Comfort",
+        "Hormonal Balance",
+        "PCOS Treatment",
+        "Angelica Sinensis",
+        "Menstrual Cycle Regulation",
+        "Cramp Relief",
+        "Uterine Warmth",
+        "Fertility Support",
+        "Moon Cycle Harmony",
+        "Dysmenorrhea Relief"
+      ],
+      "faqs": [
+        {
+          "q": "How does Eve Comfort address irregular menstruation?",
+          "a": "Formulated with Angelica Sinensis, it naturally stimulates pelvic blood circulation and regulates hormone levels to stabilize the menstrual cycle."
+        },
+        {
+          "q": "Can it help manage Polycystic Ovary Syndrome (PCOS)?",
+          "a": "Eve Comfort restores hormonal equilibrium, which is clinically crucial for softening ovarian cysts and encouraging regular ovulation in PCOS patients."
+        },
+        {
+          "q": "Is it effective for severe cramping (dysmenorrhea)?",
+          "a": "Yes. It acts as a botanical antispasmodic, radically warming the uterus and preventing intense muscular contractions during your cycle."
+        },
+        {
+          "q": "Can it clear dark, clotted menstrual blood?",
+          "a": "Eve Comfort removes 'blood stasis' by purifying the uterine environment, resulting in a cleaner, noticeably healthier, brighter red flow."
+        },
+        {
+          "q": "Is it safe to use while trying to conceive?",
+          "a": "Absolutely. It prepares the uterine lining for healthy implantation by making it warmer and more nutrient-rich."
+        },
+        {
+          "q": "Should I take it during my active period?",
+          "a": "We recommend pausing the capsules during heavy flow days to prevent excessive bleeding, resuming immediately after your cycle ends."
+        }
+      ]
+    },
+    {
+      "id": "cordy-active",
+      "name": "Cordy Active",
+      "price": 21000,
+      "img": "Cordy Active.png",
+      "use": "Stamina & Respiratory Health",
+      "clinical_name": "Cordyceps Sinensis Mycelium",
+      "keywords": [
+        "Kedi Cordy Active",
+        "Stamina Supplement",
+        "Respiratory Health",
+        "Cordyceps Sinensis",
+        "Asthma Relief",
+        "Lung Support",
+        "Physical Endurance",
+        "Immune Modulation",
+        "Chronic Fatigue Recovery",
+        "Oxygenation Boost"
+      ],
+      "faqs": [
+        {
+          "q": "Can Cordy Active help with Asthma?",
+          "a": "Yes! Cordy Active significantly widens bronchial airways, allowing more oxygen into the lungs and reducing the frequency of severe asthmatic spasms."
+        },
+        {
+          "q": "How does it combat chronic fatigue?",
+          "a": "The Cordyceps Sinensis Mycelium optimizes cellular oxygen absorption, giving you profound, jitter-free physical endurance that lasts all day."
+        },
+        {
+          "q": "Is the supplement safe for active athletes?",
+          "a": "Cordy Active is a favorite among professional athletes because it naturally spikes VO2 Max (oxygen capacity) without violating anti-doping laws."
+        },
+        {
+          "q": "Can it slow down signs of aging?",
+          "a": "By efficiently scavenging free radicals and reversing deep cellular oxidation, it powerfully preserves both skin elasticity and organ youthfulness."
+        },
+        {
+          "q": "Does it improve male or female libido?",
+          "a": "Yes, enhanced kidney function and increased blood oxygenation naturally result in a stronger, healthier sex drive for both genders."
+        },
+        {
+          "q": "What is the daily recommended dosage?",
+          "a": "For general stamina and lung health, we recommend 4 capsules twice daily with plenty of water."
+        }
+      ]
+    },
+    {
+      "id": "jointeez",
+      "name": "Jointeez",
+      "price": 19500,
+      "img": "JOINTEEZ.png",
+      "use": "Arthritis & Bone Pain",
+      "clinical_name": "Arthro-Botanical Complex",
+      "keywords": [
+        "Kedi Jointeez",
+        "Arthritis Relief",
+        "Bone Pain Treatment",
+        "Joint Lubrication",
+        "Synovial Fluid",
+        "Cartilage Repair",
+        "Rheumatism Cure",
+        "Back Pain Relief",
+        "Mobility Support",
+        "Arthro-Botanical Complex"
+      ],
+      "faqs": [
+        {
+          "q": "How fast will Jointeez relieve severe knee pain?",
+          "a": "While noticeable pain reduction occurs within 7 days, replacing depleted synovial fluid (joint lubrication) typically requires a 30-day protocol."
+        },
+        {
+          "q": "Can Jointeez reverse Rheumatoid Arthritis?",
+          "a": "It specifically targets the autoimmune inflammation attacking your joints, pausing deterioration while botanical compounds assist in cartilage repair."
+        },
+        {
+          "q": "Does it help with lower back pain and sciatica?",
+          "a": "Yes. Jointeez improves the micro-circulation around the spinal discs, aggressively reducing the localized swelling that pinches the sciatic nerve."
+        },
+        {
+          "q": "Is it safe for individuals with stomach ulcers?",
+          "a": "Unlike NSAIDs (like Ibuprofen) that aggressively destroy the stomach lining, Jointeez tackles pain through purely herbal pathways, ensuring your stomach remains completely safe."
+        },
+        {
+          "q": "Can I stop my prescribed painkillers instantly?",
+          "a": "We recommend a gradual phase-out. Use Jointeez alongside them initially, and taper off the painkillers as the herbal synthesis takes effect."
+        },
+        {
+          "q": "What is the best way to take Jointeez?",
+          "a": "Take 2 capsules twice daily after meals. For comprehensive arthritis reversal, pair it with Kedi Calmazine for deep bone structural repair."
+        }
+      ]
+    },
+    {
+      "id": "ultramega",
+      "name": "Ultramega",
+      "price": 25000,
+      "img": "Ultramega.png",
+      "use": "Omega-3 Heart & Brain",
+      "clinical_name": "High-Potency Fish Oil",
+      "keywords": [
+        "Kedi Ultramega",
+        "Omega-3 Fish Oil",
+        "Heart Health",
+        "Brain Function",
+        "Vision Support",
+        "Cholesterol Balance",
+        "Joint Lubrication",
+        "Cardiovascular Shield",
+        "DHA EPA Supplement",
+        "Vascular Clearing"
+      ],
+      "indications": [
+        {
+          "icon": "ri-heart-pulse-line",
+          "title": "Heart Health",
+          "desc": "Maintains healthy cardiovascular rhythms."
+        },
+        {
+          "icon": "ri-eye-line",
+          "title": "Vision",
+          "desc": "Soothes macular degeneration systems."
+        },
+        {
+          "icon": "ri-brain-line",
+          "title": "Brain Function",
+          "desc": "Optimizes lipid profiles for focus."
+        },
+        {
+          "icon": "ri-drop-line",
+          "title": "Joint Support",
+          "desc": "Lubricates creaky joints deeply."
+        },
+        {
+          "icon": "ri-medal-fill",
+          "title": "Immunity",
+          "desc": "Omega-3s fight systemic inflammation."
+        },
+        {
+          "icon": "ri-shield-check-line",
+          "title": "Cholesterol",
+          "desc": "Balances HDL and LDL naturally."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "James T.",
+          "loc": "US",
+          "quote": "\"My joints feel 10 years younger!\""
+        },
+        {
+          "n": "Sarah L.",
+          "loc": "UK",
+          "quote": "\"Cholesterol is finally in check.\""
+        }
+      ],
+      "trivia": [
+        "Omega-3 fatty acids are essential but cannot be generated by your own body.",
+        "Deep-sea fish oil profoundly supports synaptic transmission in the brain."
+      ],
+      "faqs": [
+        {
+          "q": "Is this fish oil purified of mercury and heavy metals?",
+          "a": "Yes, Kedi Ultramega uses deep-sea high-potency fish oil that undergoes molecular distillation to guarantee zero heavy metal contamination."
+        },
+        {
+          "q": "How does it benefit cardiovascular health?",
+          "a": "It is ultra-rich in EPA and DHA, which actively dissolve plaque buildup in arteries, radically lowering bad cholesterol (LDL) and triglycerides."
+        },
+        {
+          "q": "Can Ultramega improve memory and brain function?",
+          "a": "Absolutely. The brain is 60% fat, and DHA is the exact specialized lipid required to improve synaptic transmission, focus, and memory retention."
+        },
+        {
+          "q": "Does it have a bad fishy aftertaste?",
+          "a": "No, our premium softgels are formulated to dissolve lower in the digestive tract, preventing 'fish burps' and maximizing lipid absorption."
+        },
+        {
+          "q": "Is it effective for joint lubrication?",
+          "a": "Yes, Omega-3 fatty acids are natural anti-inflammatories that aggressively reduce joint stiffness and physically lubricate creaky arthritic joints."
+        },
+        {
+          "q": "How many softgels should I take daily?",
+          "a": "We highly recommend 1 softgel daily for general health, or 2 softgels daily if targeting high cholesterol or severe joint inflammation."
+        }
+      ]
+    },
+    {
+      "id": "calmazine",
+      "name": "Calmazine",
+      "price": 14000,
+      "img": "Calmazine.png",
+      "use": "Bone Density & Sleep",
+      "clinical_name": "Calcium Magnesium Zinc Matrix",
+      "keywords": [
+        "Kedi Calmazine",
+        "Calcium Magnesium Zinc",
+        "Bone Density",
+        "Sleep Aid",
+        "Skeletal Health",
+        "Testosterone Boost",
+        "Immune Support",
+        "Electrolyte Balance",
+        "Heart Rhythm",
+        "Teeth Strengthening"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Calmazine better than regular calcium supplements?",
+          "a": "Calcium alone cannot be absorbed properly. Calmazine combines Calcium, Magnesium, and Zinc in the exact biological ratio required for near 100% bone absorption."
+        },
+        {
+          "q": "Does it help with insomnia?",
+          "a": "Yes! Magnesium acts as a powerful natural relaxant for the central nervous system, ensuring you fall asleep faster and enjoy deep, unbroken rest."
+        },
+        {
+          "q": "Can Calmazine prevent Osteoporosis?",
+          "a": "By physically increasing resting bone mass density and halting calcium extraction from your skeleton, it is a definitive defense against Osteoporosis."
+        },
+        {
+          "q": "Is it beneficial for pregnant mothers?",
+          "a": "Absolutely. It ensures the baby's skeletal structure develops flawlessly without depleting the mother's own calcium reserves or causing tooth decay."
+        },
+        {
+          "q": "Does it cause kidney stones?",
+          "a": "Because our specific Calcium/Magnesium matrix prevents ectopic calcification (calcium settling in soft tissues), it is entirely safe for the kidneys."
+        },
+        {
+          "q": "What is the recommended daily intake?",
+          "a": "Take 1 tablet daily. Do not exceed the recommended dose without direct guidance from a consulting physician."
+        }
+      ]
+    },
+    {
+      "id": "haemocare",
+      "name": "Haemocare",
+      "price": 17500,
+      "img": "Haemocare.png",
+      "use": "Blood Builder & Anemia",
+      "clinical_name": "Organic Iron Synthesis",
+      "keywords": [
+        "Kedi Haemocare",
+        "Blood Builder",
+        "Anemia Treatment",
+        "Iron Supplement",
+        "Red Blood Cell Boost",
+        "Post-Natal Recovery",
+        "Oxygen Level Increase",
+        "Oxygen Energy",
+        "Organic Iron",
+        "Vitality Boost"
+      ],
+      "faqs": [
+        {
+          "q": "How fast can Haemocare correct Anemia?",
+          "a": "Haemocare's organic iron synthesis begins elevating red blood cell counts and hemoglobin levels noticeably within just 10 to 14 days of consistent usage."
+        },
+        {
+          "q": "Will it cause constipation like synthetic iron pills?",
+          "a": "No. Haemocare relies on advanced botanical iron sources that the digestive tract recognizes naturally, entirely preventing the constipation associated with cheap ferrous sulfate."
+        },
+        {
+          "q": "Is it safe for pregnant or nursing mothers?",
+          "a": "Yes, it is the premier choice for maternal care, preventing postpartum hemorrhage and safely replenishing massive blood loss following delivery."
+        },
+        {
+          "q": "Can Haemocare boost energy levels?",
+          "a": "By increasing your red blood cell count, it forces vastly more oxygen into your cells, destroying chronic fatigue and restoring vibrant stamina."
+        },
+        {
+          "q": "Does it assist with severe menstrual blood loss?",
+          "a": "Absolutely. It rapidly replaces the iron lost during heavy periods, totally preventing the dizziness, lethargy, and paleness of menstrual anemia."
+        },
+        {
+          "q": "When should I take Haemocare for optimal absorption?",
+          "a": "Take it on an empty stomach with a glass of water or citrus juice (Vitamin C enhances iron uptake). Avoid taking it alongside dairy."
+        }
+      ]
+    },
+    {
+      "id": "multivitamin",
+      "name": "Mina Multivitamin",
+      "price": 11000,
+      "img": "Multivitamin.png",
+      "use": "Daily Vitality",
+      "clinical_name": "Organic Vitamin Complex",
+      "keywords": [
+        "Mina Multivitamin",
+        "Daily Vitality",
+        "Organic Vitamin Complex",
+        "Nutritional Insurance",
+        "Immune System Coverage",
+        "Metabolic Boost",
+        "Energy Support",
+        "Skin Health",
+        "B-Complex",
+        "Wellness Bridge"
+      ],
+      "faqs": [
+        {
+          "q": "Why should I take Mina Multivitamin daily?",
+          "a": "Even with a healthy diet, soil depletion makes it incredibly difficult to get all essential trace minerals. Mina acts as your foundational daily nutritional insurance."
+        },
+        {
+          "q": "Does it contain artificial colorants or fillers?",
+          "a": "No, it is an organic vitamin complex that leverages raw bio-available compounds for maximum systemic absorption without chemical fillers."
+        },
+        {
+          "q": "Can it improve my skin and hair health?",
+          "a": "Yes! The potent B-Complex and Vitamin E profile actively nourishes keratin production, resulting in noticeably stronger hair and radiantly clear skin."
+        },
+        {
+          "q": "Will it give me a jittery energy crash?",
+          "a": "Unlike caffeine-based energy supplements, Mina feeds your cellular mitochondria directly, providing smooth, sustained energy throughout the entire day."
+        },
+        {
+          "q": "Is it suitable for the elderly?",
+          "a": "Absolutely. It bridges the massive nutritional gaps that occur as digestion naturally weakens with age, keeping vital organs functioning at their peak."
+        },
+        {
+          "q": "Can I take it on an empty stomach?",
+          "a": "While safe, we always recommend taking multivitamins with food to maximize the absorption of the critical fat-soluble vitamins (A, D, E, and K)."
+        }
+      ]
+    },
+    {
+      "id": "v-ca",
+      "name": "V-Ca",
+      "price": 9500,
+      "img": "Vitamin C.png",
+      "use": "Immunity & Skin",
+      "clinical_name": "Effervescent Vitamin C + Ca",
+      "keywords": [
+        "Kedi V-Ca",
+        "Vitamin C Calcium",
+        "Immune Power",
+        "Skin Collagen",
+        "Effervescent Vitamin C",
+        "Wound Healing",
+        "Antioxidant Boost",
+        "Bone Structure",
+        "Cold Prevention",
+        "Scurvy Remedy"
+      ],
+      "faqs": [
+        {
+          "q": "Why is V-Ca an effervescent tablet?",
+          "a": "The effervescent (fizzing) form forcefully dissolves the active ingredients into a liquid state before drinking, ensuring a massive 99% absorption rate compared to standard pills."
+        },
+        {
+          "q": "How does V-Ca boost the immune system?",
+          "a": "It instantly saturates your white blood cells with ultra-high doses of Vitamin C, drastically reducing the duration and severity of the common cold."
+        },
+        {
+          "q": "Can V-Ca clear up my skin?",
+          "a": "Yes! Vitamin C is the strict biological building block for Collagen. V-Ca rapidly thickens the dermal layer, smoothing out fine lines and clearing blemishes."
+        },
+        {
+          "q": "Does it help with bleeding gums?",
+          "a": "Bleeding gums are the first hallmark of subclinical Scurvy (Vitamin C deficiency). V-Ca aggressively repairs capillary walls, stopping bleeding gums permanently."
+        },
+        {
+          "q": "Is it heavily sweetened with toxic sugar?",
+          "a": "No, we utilize low-glycemic, natural orange extract to provide a delicious citrus flavor without violently spiking your blood sugar architecture."
+        },
+        {
+          "q": "How many tablets can I dissolve per day?",
+          "a": "Dissolve 1 tablet in exactly 200ml of room-temperature or cold water daily. Do not use extremely hot water, as it obliterates delicate Vitamin C molecules."
+        }
+      ]
+    },
+    {
+      "id": "lirich",
+      "name": "Lirich",
+      "price": 16500,
+      "img": "Lirich.png",
+      "use": "Glucose Control",
+      "clinical_name": "Advanced Insulin Modulator",
+      "keywords": [
+        "Kedi Lirich",
+        "Glucose Optimizer",
+        "Insulin Sensitivity",
+        "Sugar Control",
+        "Pancreas Regeneration",
+        "Diabetes Management",
+        "Metabolic Harmony",
+        "Blood Viscosity Support",
+        "Thirst Relief",
+        "Diabetic Care"
+      ],
+      "faqs": [
+        {
+          "q": "How does Lirich differ from Diawell?",
+          "a": "While Diawell focuses heavily on the pancreas, Lirich acts as an advanced insulin modulator that repairs insulin receptor sites deeply embedded in your muscle and fat cells."
+        },
+        {
+          "q": "Can Lirich prevent pre-diabetes from worsening?",
+          "a": "Absolutely. By aggressively destroying cellular insulin resistance, Lirich halts the metabolic progression from pre-diabetes into full-blown Type 2 Diabetes."
+        },
+        {
+          "q": "Does Lirich help with extreme diabetic thirst?",
+          "a": "Yes. It balances blood viscosity and flushes excessive circulating sugar naturally, eliminating the endless cycle of intense thirst and frequent urination."
+        },
+        {
+          "q": "Is it safe to use with other Kedi supplements?",
+          "a": "Yes, for a completely transformative metabolic reset, taking Lirich alongside Diawell and Magilim forms our Ultimate Diabetic Challenge Pack."
+        },
+        {
+          "q": "Can I eat sugary foods if I take Lirich?",
+          "a": "No herbal protocol is a license for a disastrous diet. For Lirich to perform successfully, you must still maintain disciplined carbohydrate restriction."
+        },
+        {
+          "q": "How many capsules should I take?",
+          "a": "The standard protocol requires taking 3 capsules three times daily. Consult your physician to map your falling glucose trends."
+        }
+      ]
+    },
+    {
+      "id": "qinghao",
+      "name": "Qinghao",
+      "price": 10500,
+      "img": "Qinghao.png",
+      "use": "Malaria Clearance",
+      "clinical_name": "Artemisinin Complex",
+      "keywords": [
+        "Kedi Qinghao",
+        "Malaria Treatment",
+        "Artemisinin Complex",
+        "Fever Relief",
+        "Parasite Clearance",
+        "Plasmodium Killer",
+        "Blood Purification",
+        "Natural Anti-Malarial",
+        "Rapid Infection Recovery",
+        "Tropical Medicine"
+      ],
+      "indications": [
+        {
+          "icon": "ri-bug-line",
+          "title": "Malaria",
+          "desc": "Rapid clearance of plasmodium."
+        },
+        {
+          "icon": "ri-temp-hot-line",
+          "title": "Fevers",
+          "desc": "Breaks high temperature spikes."
+        },
+        {
+          "icon": "ri-shield-flash-line",
+          "title": "Immunity",
+          "desc": "Protects cells post-infection."
+        },
+        {
+          "icon": "ri-drop-line",
+          "title": "Liver",
+          "desc": "Reduces hepatomegaly swelling."
+        },
+        {
+          "icon": "ri-virus-line",
+          "title": "Parasites",
+          "desc": "Flushes hidden blood parasites."
+        },
+        {
+          "icon": "ri-heart-pulse-fill",
+          "title": "Fatigue",
+          "desc": "Restores rapid energy levels."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "Chika P.",
+          "loc": "NG",
+          "quote": "\"Cleared my malaria in 3 doses. Incredible.\""
+        },
+        {
+          "n": "John B.",
+          "loc": "GH",
+          "quote": "\"No more re-occurring fevers every month.\""
+        }
+      ],
+      "trivia": [
+        "Artemisinin won the Nobel Prize for its unprecedented malaria clearance rate.",
+        "Qinghao literally suffocates the parasite deep within your red blood cells.",
+        "Unlike synthetic drugs, it has a near-zero resistance footprint."
+      ],
+      "faqs": [
+        {
+          "q": "Does Qinghao cure Malaria completely?",
+          "a": "Yes, its Artemisinin Complex aggressively crosses into the red blood cells to systematically annihilate the Plasmodium parasite and clear the infection entirely."
+        },
+        {
+          "q": "How soon will my fever break after starting dosage?",
+          "a": "Qinghao is globally renowned for its near-instant action. Most severe malarial fevers and chills break within the first 12 to 24 hours of starting the protocol."
+        },
+        {
+          "q": "Is it meant for prevention or active treatment?",
+          "a": "Qinghao is specialized for the active, rapid clearance of severe Malaria. For prevention, physical barriers like mosquito nets are strictly recommended."
+        },
+        {
+          "q": "Does the malaria parasite resist Qinghao?",
+          "a": "Unlike cheap synthetic chloroquines which face immense global resistance, Artemisinin physically suffocates the parasite with oxygen radicals, making resistance almost biologically impossible."
+        },
+        {
+          "q": "Can children take Qinghao safely?",
+          "a": "Yes, but the dosage must be strictly adjusted based on the child's exact body weight. Please consult the dosage chart or a verified clinical physician."
+        },
+        {
+          "q": "What happens if I don't finish the entire dosage?",
+          "a": "You must complete the entire dosage packet even if you feel completely cured on day two. Failure to do so allows surviving parasites to mutate and return violently."
+        }
+      ]
+    },
+    {
+      "id": "refresh-tea",
+      "name": "Refresh Tea",
+      "price": 7500,
+      "img": "refresh-tea.png",
+      "use": "Vision & Liver Detox",
+      "clinical_name": "Camellia Sinensis Blend",
+      "keywords": [
+        "Kedi Refresh Tea",
+        "Liver Detox",
+        "Vision Support",
+        "Herbal Cleanser",
+        "Digestive Tea",
+        "Optical Health",
+        "Skin Clarity",
+        "Bile Duct Detox",
+        "Camellia Sinensis",
+        "Soothing Wellness"
+      ],
+      "faqs": [
+        {
+          "q": "Does Refresh Tea contain heavy caffeine?",
+          "a": "No, it utilizes a specialized Camellia Sinensis blend that provides a calm, soothing metabolic lift without the severe anxiety or crashes associated with heavy caffeine."
+        },
+        {
+          "q": "How does it protect the eyes?",
+          "a": "It clears toxic 'heat' from the liver. In traditional clinical synthesis, the liver meridian directly influences ocular health, powerfully reducing red, strained, and watery eyes."
+        },
+        {
+          "q": "Is it safe to drink every day?",
+          "a": "Absolutely. Refresh Tea is a mild, balancing daily detoxifier designed to safely flush environmental toxins from your bile duct and bloodstream on an ongoing basis."
+        },
+        {
+          "q": "Can it clear sudden skin breakouts?",
+          "a": "Yes. When your liver is overworked, toxins push out through the skin. By efficiently cleansing your liver pathways, Refresh Tea dramatically clears up sudden facial and bodily acne."
+        },
+        {
+          "q": "Should I add sugar or milk?",
+          "a": "To experience the maximum detoxifying effect of the herbal compounds, it must be consumed strictly plain or with a light touch of raw, unpasteurized honey."
+        },
+        {
+          "q": "When is the best time to drink Refresh Tea?",
+          "a": "For optimal liver cleansing, we recommend drinking one hot cup dynamically mid-morning or immediately after a heavily processed meal."
+        }
+      ]
+    },
+    {
+      "id": "colon-tea-cleanser",
+      "name": "Colon Tea",
+      "price": 7500,
+      "img": "colon-tea-cleanser.png",
+      "use": "Detox & Constipation",
+      "clinical_name": "Cassia Angustifolia Blend",
+      "keywords": [
+        "Kedi Colon Tea",
+        "Detox Tea",
+        "Constipation Relief",
+        "Flat Tummy Tea",
+        "Bowel Cleanser",
+        "Digestive Health",
+        "Metabolic Burn",
+        "Waste Flush",
+        "Toxin Removal",
+        "Natural Laxative Tea"
+      ],
+      "faqs": [
+        {
+          "q": "Is Colon Tea for weight loss or just constipation?",
+          "a": "While it aggressively relieves severe constipation, the removal of violently impacted fecal matter inherently results in a significantly flatter tummy and notable immediate weight loss."
+        },
+        {
+          "q": "Does it cause painful bathroom emergencies?",
+          "a": "The Cassia Angustifolia blend stimulates deep bowel peristalsis over 6 to 8 hours. It guarantees a massive flush but allows you to anticipate the movement safely."
+        },
+        {
+          "q": "Can it help wash out intestinal parasites?",
+          "a": "Yes, its powerful sweeping action radically changes the pH and physical environment of the colon, helping to dislodge and flush out stubborn parasitic waste."
+        },
+        {
+          "q": "Is it safe to use continuously for months?",
+          "a": "No. Colon Tea is an intensive detox protocol designed for short, aggressive 7-to-14-day clearance cycles. Rest your digestive system between cycles."
+        },
+        {
+          "q": "What is the best routine for taking it?",
+          "a": "Drink one strong cup directly before going to sleep. The herbal synthesis will metabolize overnight, ensuring a massive, effortless clearance first thing in the morning."
+        },
+        {
+          "q": "Can I drink it hot or cold?",
+          "a": "Always prepare and consume Colon Tea hot. Heat dynamically activates the Cassia enzymes required to strip hardened waste from the colon walls."
+        }
+      ]
+    },
+    {
+      "id": "massage-machine",
+      "name": "BCM massager",
+      "price": 420000,
+      "img": "BCM massager.png",
+      "use": "Blood Circulation",
+      "clinical_name": "Magnetic Bio-Vibrator",
+      "keywords": [
+        "Kedi BCM",
+        "Blood Circulation Machine",
+        "Magnetic Bio-Vibrator",
+        "Vascular Cleansing",
+        "Neuropathy Relief",
+        "Post-Stroke Recovery",
+        "Aerobic Exercise Equivalent",
+        "Reflexology",
+        "Lymphatic Drainage",
+        "Wellness Technology"
+      ],
+      "faqs": [
+        {
+          "q": "How does the BCM work exactly?",
+          "a": "The Blood Circulation Machine utilizes high-frequency spiral vibration to drastically accelerate blood flow, clearing vascular blockages safely from the soles of your feet to your brain."
+        },
+        {
+          "q": "Is it equivalent to athletic exercise?",
+          "a": "Yes! Just 15 minutes of standing on the BCM generates the exact same cardiovascular blood flow and lymphatic drainage as running 5 kilometers."
+        },
+        {
+          "q": "Can it help recovering stroke patients?",
+          "a": "Absolutely. By aggressively forcing oxygenated blood into paralyzed or dormant neuropathic pathways, it is the premier rehabilitative device for restoring muscle response."
+        },
+        {
+          "q": "Is it safe for extremely hypertensive users?",
+          "a": "If your blood pressure is critically unstable, you must consult a physician first. Start by sitting down and placing only your hands or feet on the BCM."
+        },
+        {
+          "q": "Does it help cure chronic insomnia?",
+          "a": "Yes. By vigorously massaging reflexology points on the feet, it violently drains stress hormones from the nervous system, plunging you into deep sleep."
+        },
+        {
+          "q": "How many times a day should I use it?",
+          "a": "For maximum safety and vascular health, limit usage to extreme precision: exactly 15 minutes per session, once or twice daily."
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-cup",
+      "name": "Hydrogen Cup",
+      "price": 65000,
+      "img": "Hydrogen Cup.png",
+      "use": "Antioxidant Hydration",
+      "clinical_name": "Molecular Electrolysis System",
+      "keywords": [
+        "Kedi Hydrogen Cup",
+        "Antioxidant Water",
+        "Molecular Electrolysis",
+        "Hydration Technology",
+        "Anti-Aging Water",
+        "Cellular Health",
+        "Alkaline Water",
+        "H2 Infused",
+        "Lactic Acid Flush",
+        "Premium Wellness Device"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Hydrogen Cup different from regular supplements?",
+          "a": "Unlike localized treatments, Hydrogen Cup uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Hydrogen Cup?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Hydrogen Cup?",
+          "a": "No. Kedi Hydrogen Cup is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Hydrogen Cup approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Hydrogen Cup alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "kedi-soaps",
+      "name": "Kedi Soaps",
+      "price": 4000,
+      "img": "Kedi Soaps.png",
+      "use": "Acne & Fungal Treatment",
+      "clinical_name": "Botanical Dermatology Series",
+      "keywords": [
+        "Kedi Soaps",
+        "Dermatology Series",
+        "Acne Treatment",
+        "Fungal Remedy",
+        "Skin Tone Restoration",
+        "Antibacterial Soap",
+        "Ringworm Remedy",
+        "Eczema Cure",
+        "Herbal Cleansing",
+        "Botanical Skincare"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Kedi Soaps different from regular supplements?",
+          "a": "Unlike localized treatments, Kedi Soaps uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Kedi Soaps?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Kedi Soaps?",
+          "a": "No. Kedi Kedi Soaps is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Kedi Soaps approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Kedi Soaps alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "memorease",
+      "name": "Memorease",
+      "price": 12500,
+      "img": "Memorease.png",
+      "use": "Memory & Tinnitus",
+      "clinical_name": "Ginkgo Biloba Synthesis",
+      "keywords": [
+        "Kedi Memorease",
+        "Memory Support",
+        "Tinnitus Relief",
+        "Ginkgo Biloba",
+        "Cognitive Focus",
+        "Brain Oxygenation",
+        "Headache Relief",
+        "Alzheimer Prevention",
+        "Mental Clarity",
+        "Neural Protection"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Memorease different from regular supplements?",
+          "a": "Unlike localized treatments, Memorease uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Memorease?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Memorease?",
+          "a": "No. Kedi Memorease is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Memorease approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Memorease alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "vigor-essential",
+      "name": "Vigor Essential",
+      "price": 16500,
+      "img": "Vigor Essential.png",
+      "use": "Prostate Health",
+      "clinical_name": "Male Vitality Compound",
+      "keywords": [
+        "Kedi Vigor Essential",
+        "Prostate Health",
+        "Male Vitality",
+        "BPH Prevention",
+        "Urinary Flow Support",
+        "DHT Blocker",
+        "Prostate Shrinking",
+        "Male Aging Support",
+        "Urinary Health",
+        "Botanical Prostate Guard"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Vigor Essential different from regular supplements?",
+          "a": "Unlike localized treatments, Vigor Essential uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Vigor Essential?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Vigor Essential?",
+          "a": "No. Kedi Vigor Essential is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Vigor Essential approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Vigor Essential alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "vip-massage-chair",
+      "name": "VIP Massage Chair",
+      "price": 3500000,
+      "img": "VIP Massage Chair.png",
+      "use": "Zero-Gravity Relaxation",
+      "clinical_name": "AI Shiatsu System",
+      "keywords": [
+        "Kedi VIP Massage Chair",
+        "Shiatsu Experience",
+        "Zero-Gravity Relaxation",
+        "Stress Recovery",
+        "Luxury Health",
+        "Posture Correction",
+        "Athletic Recovery",
+        "Robotic Massage",
+        "Total Wellness",
+        "Premium Home Spa"
+      ],
+      "indications": [
+        {
+          "icon": "ri-rest-time-fill",
+          "title": "Sleep",
+          "desc": "Accelerates deep delta sleep state."
+        },
+        {
+          "icon": "ri-men-line",
+          "title": "Back Pain",
+          "desc": "Lumbar support and heat therapy."
+        },
+        {
+          "icon": "ri-pulse-line",
+          "title": "Circulation",
+          "desc": "Zero-gravity expands blood vessels."
+        },
+        {
+          "icon": "ri-heart-pulse-fill",
+          "title": "Stress",
+          "desc": "Physically kneads out cortisol knots."
+        },
+        {
+          "icon": "ri-service-line",
+          "title": "Posture",
+          "desc": "Realigns the spinal column natively."
+        },
+        {
+          "icon": "ri-run-fill",
+          "title": "Recovery",
+          "desc": "Perfect for athletic muscle tears."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "Chief K.",
+          "loc": "NG",
+          "quote": "\"The centerpiece of my living room. Luxury and health.\""
+        },
+        {
+          "n": "Dr. Ayo",
+          "loc": "NG",
+          "quote": "\"I prescribe this for chronic skeletal fatigue.\""
+        }
+      ],
+      "trivia": [
+        "Zero gravity positioning reduces strain on the heart, mimicking astronaut seats.",
+        "Heat therapy dilates blood vessels, massively speeding up lactic acid removal.",
+        "Mechanical Shiatsu rollers map the exact curvature of your spine using AI."
+      ],
+      "faqs": [
+        {
+          "q": "What makes VIP Massage Chair different from regular supplements?",
+          "a": "Unlike localized treatments, VIP Massage Chair uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for VIP Massage Chair?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in VIP Massage Chair?",
+          "a": "No. Kedi VIP Massage Chair is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is VIP Massage Chair approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use VIP Massage Chair alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "detox-patch",
+      "name": "Detox Foot Patch",
+      "price": 8500,
+      "img": "Detox Patch.png",
+      "use": "Lymphatic Detox",
+      "clinical_name": "Reflexology Bamboo Pad",
+      "keywords": [
+        "Kedi Detox Foot Patch",
+        "Lymphatic Detox",
+        "Toxin Extraction",
+        "Reflexology Bamboo Pad",
+        "Sleep Improvement",
+        "Water Weight Loss",
+        "Body Cleansing",
+        "Energy Boost",
+        "Night Detox",
+        "Metabolic Waste Removal"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Detox Foot Patch different from regular supplements?",
+          "a": "Unlike localized treatments, Detox Foot Patch uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Detox Foot Patch?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Detox Foot Patch?",
+          "a": "No. Kedi Detox Foot Patch is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Detox Foot Patch approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Detox Foot Patch alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "grapemin-e",
+      "name": "Grapemin-E",
+      "price": 18500,
+      "img": "Grapemin E.png",
+      "use": "Anti-Aging & Skin",
+      "clinical_name": "Grape Seed Extract Matrix",
+      "keywords": [
+        "Kedi Grapemin-E",
+        "Anti-Aging",
+        "Skin Glow",
+        "Grape Seed Extract",
+        "Vitamin E",
+        "Antioxidant Matrix",
+        "Cellular age reversal",
+        "Collagen Protection",
+        "Hyper-pigmentation Remedy",
+        "Wrinkle Reduction"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Grapemin-E different from regular supplements?",
+          "a": "Unlike localized treatments, Grapemin-E uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Grapemin-E?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Grapemin-E?",
+          "a": "No. Kedi Grapemin-E is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Grapemin-E approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Grapemin-E alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "gumcare",
+      "name": "Gumcare",
+      "price": 4500,
+      "img": "Gumcare.png",
+      "use": "Oral Cavity & Bleeding",
+      "clinical_name": "Fluoride-Free Dental Guard",
+      "keywords": [
+        "Kedi Gumcare",
+        "Herbal Toothpaste",
+        "Bleeding Gums Cure",
+        "Cavity Protection",
+        "Fluoride-Free",
+        "Oral Hygiene",
+        "Fresh Breath",
+        "Tartar Removal",
+        "Enamel Shield",
+        "Natural Dental Guard"
+      ],
+      "indications": [
+        {
+          "icon": "ri-sparkling-fill",
+          "title": "Whitening",
+          "desc": "Removes deep enamel stains."
+        },
+        {
+          "icon": "ri-drop-fill",
+          "title": "Bleeding Gums",
+          "desc": "Heals sensitive oral tissues."
+        },
+        {
+          "icon": "ri-windy-fill",
+          "title": "Breath",
+          "desc": "24-hour mint freshness."
+        },
+        {
+          "icon": "ri-shield-check-line",
+          "title": "Cavities",
+          "desc": "Rebuilds micro-fissures."
+        },
+        {
+          "icon": "ri-knife-line",
+          "title": "Tartar",
+          "desc": "Breaks down hardened plaque."
+        },
+        {
+          "icon": "ri-virus-fill",
+          "title": "Bacteria",
+          "desc": "Sterilizes the entire oral cavity."
+        }
+      ],
+      "testimonials": [
+        {
+          "n": "Linda O.",
+          "loc": "NG",
+          "quote": "\"My gums stopped bleeding within 2 days!\""
+        },
+        {
+          "n": "Paul T.",
+          "loc": "US",
+          "quote": "\"The freshest breath I have had in years.\""
+        }
+      ],
+      "trivia": [
+        "Traditional chemical pastes disrupt the microscopic natural flora of your mouth.",
+        "Gumcare uses targeted rare herbs to physically seal bleeding capillaries.",
+        "It functions as an anti-inflammatory, stopping root-level toothaches fast."
+      ],
+      "faqs": [
+        {
+          "q": "What makes Gumcare different from regular supplements?",
+          "a": "Unlike localized treatments, Gumcare uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Gumcare?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Gumcare?",
+          "a": "No. Kedi Gumcare is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Gumcare approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Gumcare alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "cello-q10",
+      "name": "Cello Q10",
+      "price": 28000,
+      "img": "Cello Q10.png",
+      "use": "Heart Power & ATP",
+      "clinical_name": "Co-Enzyme Q10 Matrix",
+      "keywords": [
+        "Kedi Cello Q10",
+        "Co-Enzyme Q10",
+        "Heart Power",
+        "Cellular ATP",
+        "Mitochondria Support",
+        "Cardiovascular Health",
+        "Blood Pressure Balance",
+        "Antioxidant Protection",
+        "Heart Muscle Strength",
+        "Energy Boost"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Cello Q10 different from regular supplements?",
+          "a": "Unlike localized treatments, Cello Q10 uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Cello Q10?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Cello Q10?",
+          "a": "No. Kedi Cello Q10 is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Cello Q10 approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Cello Q10 alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "cadibetter",
+      "name": "Cadibetter",
+      "price": 18500,
+      "img": "Cadibetter.png",
+      "use": "Heart Muscle Health",
+      "clinical_name": "Cardiac Botanical Protocol",
+      "keywords": [
+        "Kedi Cadibetter",
+        "Cardiac Support",
+        "Heart Muscle Health",
+        "Vascular Tone",
+        "Arrhythmia Relief",
+        "Circulatory Protocol",
+        "Oxygen Delivery",
+        "Cardiac Recovery",
+        "Heart Rhythm Stability",
+        "Clinical Heart Supplement"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Cadibetter different from regular supplements?",
+          "a": "Unlike localized treatments, Cadibetter uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Cadibetter?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Cadibetter?",
+          "a": "No. Kedi Cadibetter is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Cadibetter approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Cadibetter alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "ginseng-coffee",
+      "name": "Ginseng Coffee",
+      "price": 6000,
+      "img": "Ginseng Coffee.png",
+      "use": "Energy & Focus",
+      "clinical_name": "Panax Ginseng Synthesis",
+      "keywords": [
+        "Kedi Ginseng Coffee",
+        "Panax Ginseng",
+        "Energy Boost",
+        "Cognitive Focus",
+        "Mental Clarity",
+        "Adaptogen Coffee",
+        "Libido Support",
+        "Metabolic Boost",
+        "Stress Relief",
+        "Natural Stamina"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Ginseng Coffee different from regular supplements?",
+          "a": "Unlike localized treatments, Ginseng Coffee uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Ginseng Coffee?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Ginseng Coffee?",
+          "a": "No. Kedi Ginseng Coffee is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Ginseng Coffee approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Ginseng Coffee alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    },
+    {
+      "id": "golden-six",
+      "name": "Golden Six",
+      "price": 14500,
+      "img": "Golden Six.png",
+      "use": "Female Vitality & Back Pain",
+      "clinical_name": "Kidney Yin Multi-Herb",
+      "keywords": [
+        "Kedi Golden Six",
+        "Female Vitality",
+        "Hormonal Balance",
+        "Kidney Yin",
+        "Back Pain Relief",
+        "Menopause Support",
+        "Vertigo Treatment",
+        "Six-Herb Formula",
+        "Dizziness Relief",
+        "Natural Yin Nourishment"
+      ],
+      "faqs": [
+        {
+          "q": "What makes Golden Six different from regular supplements?",
+          "a": "Unlike localized treatments, Golden Six uses an advanced clinical herbal synthesis that operates at the cellular level to permanently eradicate the root cause of the ailment."
+        },
+        {
+          "q": "How long is the standard protocol for Golden Six?",
+          "a": "For chronic or deeply embedded conditions, a continuous 30-day intensive cycle is highly recommended to ensure the complete clearance of toxins and regeneration of tissues."
+        },
+        {
+          "q": "Are there any synthetic chemicals in Golden Six?",
+          "a": "No. Kedi Golden Six is 100% natural, leveraging cold-synthesis extraction to perfectly preserve the delicate biological enzymes without adding artificial preservatives."
+        },
+        {
+          "q": "Is Golden Six approved for safety?",
+          "a": "Yes. It possesses full NAFDAC and international ISO 9001 certifications, ensuring it meets strict clinical purity thresholds."
+        },
+        {
+          "q": "Can I use Golden Six alongside prescription drugs?",
+          "a": "As an organic botanical, it is extremely safe. However, we advise leaving a strict 2-hour window between taking herbal protocols and synthetic chemical medications."
+        },
+        {
+          "q": "Will I experience any energy crashes?",
+          "a": "Because it works by permanently repairing organ function rather than violently overstimulating the nervous system, you will experience sustained, smooth vitality without crashes."
+        }
+      ]
+    }
+  ],
+  "branding_assets": {
+    "verified_badge": "ri-verified-badge-fill (Blue #1d9bf0)",
+    "security_seal": "ri-lock-2-fill (Green #10b981)",
+    "stars": "ri-star-fill (Yellow #ff9d00)",
+    "success_story_badge": "Success Story (Background: #fdf8f6)"
+  },
+  "clinical_knowledge_base": {
+    "hypertension": {
+      "pack": "Reishi + Golden Six",
+      "rating": "4.9/5",
+      "desc": "Widens blood vessels and calms systemic nerve load."
+    },
+    "diabetes": {
+      "pack": "Diawell + Lirich + Magilim",
+      "rating": "4.8/5",
+      "desc": "Targeted insulin modulation and glucose buffering."
+    },
+    "fibroids": {
+      "pack": "Gynapharm + Golden Hypha + Eve Comfort",
+      "rating": "4.9/5",
+      "desc": "Natural hormonal shrink protocol for uterine health."
+    },
+    "eye_problems": {
+      "pack": "Refresh Tea + Eye Beta + Lycovite",
+      "rating": "4.7/5",
+      "desc": "High-carotenoid formula for retinal protection."
+    },
+    "weak_erection": {
+      "pack": "Revive + Reishi + Vigor Essential",
+      "rating": "5.0/5",
+      "desc": "Optimizes blood flow and male hormonal pathways."
+    },
+    "arthritis": {
+      "pack": "Jointeez + Reishi + Calmazine",
+      "rating": "4.8/5",
+      "desc": "Lubricates synovial joints and reduces inflammation."
+    },
+    "constipation": {
+      "pack": "Constilease + Colon Tea",
+      "rating": "4.9/5",
+      "desc": "Stimulates peristalsis for rapid systemic clearance."
+    },
+    "anemia": {
+      "pack": "Haemocare + Multivitamin",
+      "rating": "4.7/5",
+      "desc": "Rapidly rebuilds red blood cell count and stamina."
+    },
+    "asthma": {
+      "pack": "Cordy Active + Reishi",
+      "rating": "4.6/5",
+      "desc": "Enhances bronchial oxygenation and immunity."
+    },
+    "prostate": {
+      "pack": "Vigor Essential + Lycovite",
+      "rating": "4.8/5",
+      "desc": "Inhibits BPH and clears urinary stagnation."
+    }
+  },
+  "botanical_indices": {
+    "reishi": {
+      "clinical": "Ganoderma Lucidum",
+      "benefit": "Immune Modular"
+    },
+    "gastrifort": {
+      "clinical": "Royal Jelly Synthesis",
+      "benefit": "Gastric Repair"
+    },
+    "seven-layer-sanitary": {
+      "clinical": "Negative Ion Strip",
+      "benefit": "Hormonal Balance"
+    },
+    "eye-beta": {
+      "clinical": "Lutein & Blueberry",
+      "benefit": "Retinal Support"
+    },
+    "magilim": {
+      "clinical": "Konjac Glucomannan",
+      "benefit": "Satiety & Glucose"
+    }
+  },
+  "social_previews": {
+    "twitter_handle": "@KediHealthcare",
+    "facebook_page": "KediHealthcareGlobal",
+    "whatsapp_specialist": "+2348114270136",
+    "card_type": "summary_large_image"
+  },
+  "visibility_metadata": {
+    "search_engines": {
+      "index": true,
+      "follow": true,
+      "canonical_url": "https://kedicare.vercel.app/",
+      "keywords": [
+        "Kedi Reishi",
+        "Ganoderma Lucidum",
+        "Kedi Healthcare",
+        "Immune Booster"
+      ]
+    }
+  }
+}
