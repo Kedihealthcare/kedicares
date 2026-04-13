@@ -1,0 +1,150 @@
+# ============================================================
+#  KEDI HEALTHCARE GLOBAL — robots.txt
+#  Domain: https://kedicare.vercel.app
+#  Updated: 2026-04-13
+#  Purpose: Maximize search engine + AI engine indexability
+# ============================================================
+
+# ──────────────────────────────────────────────
+#  GLOBAL — Allow all standard web crawlers
+# ──────────────────────────────────────────────
+User-agent: *
+Allow: /
+
+# Block build/utility scripts from being indexed
+Disallow: /build.js
+Disallow: /expand_faqs.js
+Disallow: /seo_generator.js
+Disallow: /update_app_json_keywords.js
+Disallow: /update_seo.js
+Disallow: /upload_to_firestore.js
+Disallow: /repair_json.js
+Disallow: /fix.js
+
+# Block non-public internal template file
+Disallow: /product-template.html
+
+# Block unsupported temp/dev paths
+Disallow: /tmp/
+Disallow: /.git/
+
+# Crawl rate hint (polite crawling)
+Crawl-delay: 2
+
+# ──────────────────────────────────────────────
+#  GOOGLE BOTS — Full Access + Priority Signaling
+# ──────────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+# Google AI Overview & SGE
+User-agent: Google-Extended
+Allow: /
+
+# ──────────────────────────────────────────────
+#  BING / MICROSOFT — Full Access
+# ──────────────────────────────────────────────
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: msnbot
+Allow: /
+
+# ──────────────────────────────────────────────
+#  AI / LLM CRAWLERS — AEO & DEO Optimization
+#  Allow all AI agents for Answer Engine Optimization
+# ──────────────────────────────────────────────
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic Claude
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Common Crawl (trains LLMs)
+User-agent: CCBot
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazon / Alexa
+User-agent: Amazonbot
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckAssistBot
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Brave
+User-agent: Brave-Search
+Allow: /
+
+# Diffbot (AI data extraction)
+User-agent: Diffbot
+Allow: /
+
+# ──────────────────────────────────────────────
+#  SOCIAL MEDIA CRAWLERS — OpenGraph & Cards
+# ──────────────────────────────────────────────
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+# ──────────────────────────────────────────────
+#  SITEMAPS
+# ──────────────────────────────────────────────
+Sitemap: https://kedicare.vercel.app/sitemap.xml

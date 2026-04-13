@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ======= ADVANCED SEO & AEO ======= -->
+    <!-- SEO_TAGS_INJECTED_HERE -->
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="app.json">
+</head>
+
+<body>
+    <div id="main">
+        <nav>
+            <a href="index.html" id="logo-text">Kedi <strong>Health</strong></a>
+            <div class="cntr-nav">
+                <a href="index.html">Home</a>
+                <a href="collection.html">Collection</a>
+                <a href="#solutions">Packs</a>
+                <a href="#catalog">Shop</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <i class="ri-menu-fill"></i>
+        </nav>
+
+        <!-- ======= PRIMARY ALERT BANNER ======= -->
+        <div id="primary-alert" class="product-alert"
+            style="background: rgba(77, 35, 28, 0.95); color: #ffc107; text-align: center; padding: 10px 15px; font-weight: 700; position: fixed; top: 10vh; width: 100%; z-index: 998; font-size: max(1vw, 13px); backdrop-filter: blur(5px); box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+            <i class="ri-flashlight-fill"></i> {{PRODUCT_NAME}} — clinically formulated to address health from the root. NAFDAC Approved & Globally Trusted.
+        </div>
+
+        <!-- ======= FLOATING CART ICON ======= -->
+        <div id="cart-icon" onclick="toggleCart()">
+            <i class="ri-shopping-basket-line"></i>
+            <span id="cart-count">0</span>
+        </div>
+
+        <!-- ======= FLOATING WHATSAPP BUTTON ======= -->
+        <a href="https://api.whatsapp.com/send/?phone=2348114270136&text=Hello! I'm interested in Kedi {{PRODUCT_NAME}}.&type=phone_number&app_absent=0"
+            target="_blank" id="whatsapp-float">
+            <i class="ri-whatsapp-line"></i>
+            <span>Chat with Us</span>
+        </a>
+
+        <!-- ======= SECTION ONE: HERO ======= -->
+        <section class="one" id="home" style="background: {{THEME_COLOR}};">
+            <h1>{{PRODUCT_NAME}}</h1>
+            <div class="hero-glow"></div>
+        </section>
+
+        <!-- Global Floating Animated Assets -->
+        <img id="fanta" src="{{PRODUCT_IMG}}" alt="{{PRODUCT_NAME}} Bottle">
+        <img id="orange-cut" src="reishi1.jfif" alt="Slide 1">
+        <img id="orange" src="reshi2.jfif" alt="Slide 2">
+        <img id="leaf" src="reishi.jfif" alt="Detail 1" style="border-radius:50%; opacity:0.1; filter: grayscale(1);">
+        <img id="leaf2" src="reishi1.jfif" alt="Detail 2" style="border-radius:50%; opacity:0.1; filter: grayscale(1);">
+
+        <!-- ======= SECTION TWO: ABOUT ======= -->
+        <section class="two" id="about">
+            <div class="lft-two">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width: 120%; opacity: 0.9;">
+                    <path fill="#d4a017"
+                        d="M41.5,-59.5C49.8,-51.1,49.7,-33.6,50.7,-19.2C51.7,-4.7,53.8,6.7,52.4,18.9C51.1,31.1,46.3,44.1,36.9,52.9C27.6,61.8,13.8,66.5,-2.5,70C-18.8,73.4,-37.7,75.6,-52.5,68.5C-67.3,61.5,-78.2,45.2,-84.5,27.1C-90.9,9,-92.7,-10.8,-80.5,-19.3C-68.3,-27.8,-42.1,-24.8,-26.3,-30.8C-10.6,-36.8,-5.3,-51.7,5.7,-59.5C16.6,-67.3,33.2,-68,41.5,-59.5Z"
+                        transform="translate(100 100)" />
+                </svg>
+            </div>
+            <div class="rght-two">
+                <span class="tag">Ancient Wisdom / Modern Science</span>
+                <h2>Nature's <em class="highlight">Update</em></h2>
+                <p>Kedi {{PRODUCT_NAME}} isn't just a supplement; it's a systemic reset. Standardized for peak potency,
+                    it targets {{PRODUCT_USE}} with surgical precision. <strong>Kedi products
+                        tackle issues from the root, unlike any other chemical products.</strong> Experience the botanical excellence reborn.</p>
+                <button class="btn-main" onclick="addToCart('{{PRODUCT_NAME}}')">Consult Specialist</button>
+            </div>
+            <div class="section-two-glow"></div>
+        </section>
+
+        <!-- ======= SECTION: TRUST BADGES ======= -->
+        <section class="trust-hub" style="padding: 6vh 8vw; background: #fff; border-bottom: 1px solid #eee;">
+            <div class="trust-badge-row">
+                <div class="t-badge"><i class="ri-shield-check-fill"></i><span>NAFDAC Reg</span></div>
+                <div class="t-badge"><i class="ri-medal-fill"></i><span>GMP Certified</span></div>
+                <div class="t-badge"><i class="ri-global-fill"></i><span>ISO Standard</span></div>
+                <div class="t-badge"><i class="ri-heart-pulse-fill"></i><span>Clinical Grade</span></div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION: RESEARCH & SCIENCE ======= -->
+        <section class="research-science" style="padding: 10vh 8vw; background: #fff;">
+            <div style="text-align:center; margin-bottom:5vh;">
+                <span class="tag">Science & Purity</span>
+                <h2 style="font-size:clamp(1.8rem, 3vw, 3rem); color:#4d231c;">Clinical <em class="highlight">Intelligence</em></h2>
+            </div>
+            <div class="research-grid">
+                <div class="research-card">
+                    <h4><i class="ri-test-tube-fill"></i> Botanical Assay</h4>
+                    <p style="font-size:0.85rem; color:#666;">Standardized extract of {{CLINICAL_NAME}} for high-efficacy support.</p>
+                </div>
+                <div class="research-card">
+                    <h4><i class="ri-microscope-fill"></i> Purity Log</h4>
+                    <p style="font-size:0.85rem; color:#666;">Cold-processed active ingredients to ensure zero-degradation of medicinal enzymes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION: PROTOCOL HIGHLIGHTS ======= -->
+        <section class="fourteen" style="padding: 10vh 8vw; background: #fff;">
+            <div style="text-align:center; margin-bottom:6vh;">
+                <span class="tag">{{PRODUCT_NAME}} Assessment</span>
+                <h2 style="font-size:clamp(1.8rem, 3vw, 3rem); color:#4d231c;">Protocol <em style="color:#ff9d00; font-style:normal;">Highlights</em></h2>
+            </div>
+            <div id="protocol-highlights-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:15px;">
+                {{PROTOCOL_HIGHLIGHTS}}
+            </div>
+        </section>
+
+        <!-- ======= SECTION: BIOLOGICAL ROADMAP ======= -->
+        <section class="results-timeline" style="padding: 10vh 8vw; background: #fff;">
+            <div style="text-align:center; margin-bottom:5vh;">
+                <span class="tag">Clinical Scope</span>
+                <h2 style="font-size:clamp(1.8rem, 3vw, 3rem); color:#4d231c;">Biological <em class="highlight">Roadmap</em></h2>
+            </div>
+            <div class="timeline-path">
+                <div class="time-node">
+                    <div class="node-circle">7</div><strong>Day 7</strong><br><small>Cellular Detox</small>
+                </div>
+                <div class="time-node">
+                    <div class="node-circle">14</div><strong>Day 14</strong><br><small>Active Restoration</small>
+                </div>
+                <div class="time-node">
+                    <div class="node-circle">28</div><strong>Day 28</strong><br><small>Systemic Vitality</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION: BOTANICAL PROTOCOL ======= -->
+        <section class="botanical-origins" style="padding: 12vh 8vw; background: #fff; position:relative; overflow:hidden;">
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:5vw; align-items:center;">
+                <div style="position:relative; order: 2;">
+                    <div class="botanical-visual" style="position:relative; z-index:2; text-align:center;">
+                        <img src="{{PRODUCT_IMG}}" alt="{{PRODUCT_NAME}}" style="width:80%; filter: drop-shadow(0 30px 50px rgba(0,0,0,0.15));" class="botanical-product-img">
+                    </div>
+                    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); width:120%; height:120%; background: radial-gradient(circle, #ff9d0011 0%, transparent 70%); z-index:1;"></div>
+                </div>
+                <div style="order: 1;">
+                    <span class="tag" style="background:#4d231c; color:#fff;">Molecular Origin</span>
+                    <h2 style="font-size:clamp(2rem, 4vw, 3.5rem); color:#4d231c; margin:20px 0; line-height:1.1;">Botanical <em class="highlight">Protocol</em></h2>
+                    <p style="color:#666; line-height:1.7; margin-bottom:30px; font-size:1.1rem;">Driven by <strong>{{CLINICAL_NAME}}</strong>, this formulation undergoes advanced molecular synthesis to preserve medicinal integrity.</p>
+                    <div style="background:#fdf8f6; padding:30px; border-radius:30px; border-left:5px solid #ff9d00; margin-bottom:10px;">
+                        <h4 style="color:#4d231c; margin-bottom:10px;"><i class="ri-leaf-line" style="color:#ff9d00;"></i> Pure Extract Concentration</h4>
+                        <p style="font-size:0.9rem; color:#444;">Formulated with premium herbal extracts to target cellular health and accelerate biological recovery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION SIX: INDICATIONS (NEW) ======= -->
+        <section class="six" id="indications">
+            <div class="ind-header">
+                <span class="tag">Medical Indications</span>
+                <h2>What <em class="highlight">{{PRODUCT_NAME}} Works For</em></h2>
+            </div>
+            <div class="ind-grid">
+                {{INDICATIONS_GRID}}
+            </div>
+        </section>
+
+        <!-- ======= SECTION THREE: SHOP (Restored Design) ======= -->
+        <section class="three" id="products">
+            <div class="card">
+                <img class="lemon lemon1" src="reishi1.jfif" alt="">
+                <h1>Standard</h1>
+                <p>90 Capsules / ₦{{PRODUCT_PRICE}}</p>
+                <div class="card-desc">Ideal for initial health boosting.</div>
+                <button onclick="addToCart('{{PRODUCT_NAME}} Standard', {{PRODUCT_PRICE}})">Add to Cart</button>
+            </div>
+            <div class="card featured-card">
+                <div class="ribbon">Best Value</div>
+                <img id="main-product" src="{{PRODUCT_IMG}}" alt="">
+                <h1>Ultimate</h1>
+                <p>270 Capsules / ₦{{PRODUCT_PRICE_3X}}</p>
+                <div class="card-desc">Complete 3-month wellness cycle.</div>
+                <button onclick="addToCart('{{PRODUCT_NAME}} Ultimate', {{PRODUCT_PRICE_3X}})">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img class="lemon lemon2" src="reishi1.jfif" alt="">
+                <h1>Intensive</h1>
+                <p>180 Capsules / ₦{{PRODUCT_PRICE_2X}}</p>
+                <div class="card-desc">Targeted support for chronic recovery.</div>
+                <button onclick="addToCart('{{PRODUCT_NAME}} Intensive', {{PRODUCT_PRICE_2X}})">Add to Cart</button>
+            </div>
+        </section>
+
+        <!-- ======= SECTION FOUR: EXPERT INSIGHTS ======= -->
+        <section class="four" id="support">
+            <div class="faq-layout">
+                <div class="expert-bio">
+                    <span class="tag">Clinical Advisor</span>
+                    <h2>Expert <em class="highlight">Analysis</em></h2>
+                    <p>Our research team analyzes thousands of clinical cases to provide these verified insights into {{CLINICAL_NAME}} efficacy.</p>
+                    <div class="expert-card">
+                        <img src="reishi.jfif" alt="Expert"
+                            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid #ff9d00;">
+                        <div>
+                            <strong>Dr. Kedi Research</strong>
+                            <span>Lead Clinical Pharmacist</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-container">
+                    <div id="faq-list-container">
+                        <!-- FAQ Injection -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION EIGHT: HEALTHCARE PACKS ======= -->
+        <section class="eight" id="solutions">
+            <div class="sol-header">
+                <span class="tag">Complete Protocols</span>
+                <h2>Kedi <em class="highlight">Challenge Packs</em></h2>
+                <p>Curated protocols designed for intensive cellular transformation.</p>
+            </div>
+
+            <div class="testi-track" style="display:flex; gap:2vw; overflow-x:auto; padding-bottom:20px;">
+                <!-- GLOBAL_HEALTHPACKS_INJECT -->
+            </div>
+        </section>
+
+        <section class="five" id="testimonials">
+            <div class="testi-header">
+                <span class="tag">Community Voice</span>
+                <h2>Global <em class="highlight">Success Stories</em></h2>
+            </div>
+            <div class="testi-slider-container">
+                <div class="testi-track">
+                    <!-- GLOBAL_TESTIMONIALS_INJECT -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION NINE: PRODUCT CATALOG (NEW) ======= -->
+        <section class="nine" id="catalog">
+            <div class="cat-header">
+                <span class="tag">The Kedi Collection</span>
+                <h2>Premium <em class="highlight">Healthcare Formulas</em></h2>
+                <p>Scientifically formulated herbal extensions for total body wellness.</p>
+            </div>
+
+            <div class="cat-slider-container">
+                <div class="cat-track">
+                    <!-- Data Generator Will Inject the Master Slider Here via build.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION TEN: CONTACT & SUPPORT (NEW) ======= -->
+        <section class="ten" id="contact">
+            <div class="con-header">
+                <span class="tag">Get In Touch</span>
+                <h2>Global <em class="highlight">Support Hub</em></h2>
+                <p>Have questions about a protocol? Our clinical team is ready to assist you.</p>
+            </div>
+
+            <div class="con-grid">
+                <div class="con-card">
+                    <i class="ri-whatsapp-fill" style="color:#25d366;"></i>
+                    <h3>WhatsApp Support</h3>
+                    <p>Direct access to our senior healthcare consultants.</p>
+                    <a href="https://api.whatsapp.com/send/?phone=2348114270136&text=Hello! I need clinical support with a Kedi protocol.&type=phone_number&app_absent=0"
+                        class="con-link">Message Now</a>
+                </div>
+                <div class="con-card">
+                    <i class="ri-map-pin-2-fill" style="color:#ff9d00;"></i>
+                    <h3>Office Locations</h3>
+                    <p>Lagos HQ | Abuja | London | Accra</p>
+                    <span class="con-text">Visit Kedi Global Centers</span>
+                </div>
+                <div class="con-card">
+                    <i class="ri-mail-send-fill" style="color:#4d231c;"></i>
+                    <h3>Email Inquiry</h3>
+                    <p>For corporate and bulk partnership requests.</p>
+                    <span class="con-text">support@kediglobal.com</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION SEVEN: SOCIAL HUB (CATEGORIZED) ======= -->
+        <section class="seven" id="community">
+            <div class="testi-header">
+                <span class="tag">#KediVerified</span>
+                <h2>Community <em class="highlight">Buzz</em></h2>
+                <p style="font-size:1rem; color:#999; margin-top:12px;">
+                    <i class="ri-user-voice-fill" style="color:#ff9d00;"></i>
+                    <strong id="buzz-total-count" style="color:#4d231c;">250+</strong> verified patient stories &amp; counting
+                </p>
+            </div>
+            <div class="social-content-wrapper" style="width:85vw; margin:0 auto;">
+                <div id="social-gallery" class="buzz-grid-2x4"></div>
+            </div>
+            <div id="buzz-pagination"></div>
+        </section>
+
+        <!-- ======= SECTION ELEVEN: DO YOU KNOW ======= -->
+        <section class="eleven" id="trivia">
+            <div class="trivia-header">
+                <span class="tag">Trivia</span>
+                <h2>Do You <em class="highlight">Know?</em></h2>
+            </div>
+            <div class="testi-slider-container">
+                <div class="testi-track" id="trivia-track">
+                    <!-- GLOBAL_TRIVIA_INJECT -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION TWELVE: WHATSAPP COMMUNITY CTA ======= -->
+        <section class="twelve" id="whatsapp-group" style="background: linear-gradient(135deg, #128c7e, #075e54); color: #fff; text-align: center; padding: 6vw 10vw;">
+            <!-- GLOBAL_COMMUNITY_INJECT -->
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">Kedi Healthcare Global</div>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="https://kedicare.vercel.app/collection.html">Collection</a>
+                    <a href="#">Global Support</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ======= SHOPPING CART & CHECKOUT MODAL ======= -->
+    <div id="checkout-modal" class="modal-overlay">
+        <div class="modal checkout-content">
+            <i class="ri-close-line" onclick="toggleCart()"></i>
+
+            <div id="cart-phase">
+                <h3 class="modal-title">Shopping Basket</h3>
+                <div id="cart-items-list"></div>
+                <div class="cart-summary">
+                    <span>Total:</span>
+                    <strong id="cart-total-price">₦0</strong>
+                </div>
+                <button class="checkout-btn" onclick="goToPhase(2)">Continue to Checkout</button>
+            </div>
+
+            <div id="shipping-phase" style="display:none;">
+                <h3 class="modal-title">Shipping Details</h3>
+                <form onsubmit="event.preventDefault(); goToPhase(3);">
+                    <input type="text" id="ship-name" placeholder="Full Name" required>
+                    <div style="display:flex; gap:10px;">
+                        <input type="text" id="ship-phone" placeholder="Phone Number" required style="flex:1;">
+                        <input type="text" id="ship-country" placeholder="Country" required style="flex:1;">
+                    </div>
+                    <div style="display:flex; gap:10px;">
+                        <input type="text" id="ship-state" placeholder="State/Province" required style="flex:1;">
+                        <input type="text" id="ship-zip" placeholder="Zip/Postcode" style="flex:1;">
+                    </div>
+                    <textarea id="ship-address" placeholder="Residential/Office Address" required></textarea>
+                    <div class="ship-select">
+                        <label>Shipping Method:</label>
+                        <select id="ship-method">
+                            <option value="Standard">Standard Shipping (FREE)</option>
+                            <option value="Express">Express Delivery (Priority)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="checkout-btn">Proceed to Payment</button>
+                    <p class="back-link" onclick="goToPhase(1)">← Back to Basket</p>
+                </form>
+            </div>
+
+            <div id="payment-phase" style="display:none;">
+                <h3 class="modal-title">Payment Verification</h3>
+                <div class="pay-selector">
+                    <div class="pay-method active" onclick="setPayMethod('transfer', this)">Transfer</div>
+                    <div class="pay-method" onclick="setPayMethod('crypto', this)">Crypto</div>
+                    <div class="pay-method" onclick="setPayMethod('pi', this)">Pi</div>
+                    <div class="pay-method" onclick="setPayMethod('pod', this)">P.O.D</div>
+                </div>
+
+                <div id="pay-instructions" class="pay-box">
+                    <div id="instr-transfer">
+                        <strong>Kedi Bank Transfer:</strong><br>
+                        <div class="crypto-network">
+                            <span>Zenith Bank:</span>
+                            <code id="bank-acc">1011223344</code>
+                            <button onclick="copyText('bank-acc')">Copy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="whatsapp-btn" onclick="submitFinalOrder()">
+                    <i class="ri-whatsapp-line"></i> Confirm & Send via WhatsApp
+                </button>
+                <p class="back-link" onclick="goToPhase(2)">← Back to Shipping</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ======= REALTIME TREATMENT TRACKER (LEFT SLIDE PANEL) ======= -->
+    <div id="progress-tracker-ui">
+        <!-- External toggle tab -->
+        <button id="tracker-tab" onclick="toggleTracker()" title="Treatment Tracker">
+            <i class="ri-timer-flash-fill"></i>
+            <span>Track</span>
+        </button>
+        <!-- Panel content -->
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
+            <h4 style="margin:0; color:#4d231c; font-size:0.95rem; display:flex; align-items:center; gap:6px;">
+                <i class="ri-heart-pulse-fill" style="color:#25d366;"></i> 28-Day Protocol
+            </h4>
+            <span id="days-count" style="font-size:0.7rem; color:#999; font-weight:700; background:#f0f9f4; color:#25d366; padding:3px 10px; border-radius:10px; border:1px solid #d4f0e0;">0/28</span>
+        </div>
+        <div class="progress-bar-bg">
+            <div id="progress-fill" class="progress-bar-fill"></div>
+        </div>
+        <div id="tracker-streak" style="font-size:0.7rem; color:#ff9d00; font-weight:700; margin-bottom:10px; display:flex; align-items:center; gap:4px;">
+            <i class="ri-fire-fill"></i> <span id="streak-count">0</span> day streak
+        </div>
+        <div class="log-day">
+            <span style="font-size:0.78rem; color:#666; font-weight:600; line-height:1.3;">Dose taken<br>today?</span>
+            <button onclick="logTreatment(getPageKeyword())" id="log-btn" style="background:linear-gradient(135deg,#25d366,#00b894); color:#fff; border:none; padding:10px 16px; border-radius:15px; cursor:pointer; font-weight:700; font-size:0.78rem; display:flex; align-items:center; gap:5px; box-shadow:0 5px 15px rgba(37,211,102,0.3); transition:0.3s;">
+                Log <i class="ri-check-double-line"></i>
+            </button>
+        </div>
+        <button onclick="resetTracker(getPageKeyword())" style="margin-top:12px; width:100%; padding:8px; border-radius:10px; border:1px solid #eee; background:transparent; color:#ccc; font-size:0.7rem; cursor:pointer; transition:0.3s;" onmouseover="this.style.borderColor='#ff9d00';this.style.color='#ff9d00'" onmouseout="this.style.borderColor='#eee';this.style.color='#ccc'">
+            Reset Protocol
+        </button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
